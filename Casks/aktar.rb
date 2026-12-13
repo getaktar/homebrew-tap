@@ -1,6 +1,6 @@
 cask "aktar" do
-  version "0.30.0"
-  sha256 "955c2c4ecf16590243d40a8fd5f2301705af2aa8148630abe10fe1594fb43d53"
+  version "0.31.0"
+  sha256 "b1a1b1a5fa142842ea5a8cb18681f16a177e39e88e90229e27a7b12f9d764e74"
 
   url "https://github.com/getaktar/mac/releases/download/v#{version}/Aktar-#{version}.dmg"
   name "Aktar"
