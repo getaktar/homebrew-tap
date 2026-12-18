@@ -1,8 +1,8 @@
 class AktarCli < Formula
   desc "Upload files to your own S3, R2 or B2 bucket through the Aktar app"
   homepage "https://getaktar.com/cli/"
-  url "https://registry.npmjs.org/@getaktar/cli/-/cli-0.12.0.tgz"
-  sha256 "8fce90a536b413ca8face2d36b4adb119ebbfdfc8810164c540626f193c6af10"
+  url "https://registry.npmjs.org/@getaktar/cli/-/cli-0.13.0.tgz"
+  sha256 "74eb2b8297ee950b8fb12fe91cd61142ec93cb499eebba517853694567be5ae3"
   license "MIT"
 
   depends_on "node"
